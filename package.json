@@ -1,3 +1,4 @@
+
 {
   "name": "great-demon-v4",
   "version": "4.4.0",
@@ -19,7 +20,7 @@
     "node-telegram-bot-api": "^0.66.0",
     "pino": "^9.0.0",
     "yt-search": "^2.12.1",
-    "sharp": "^0.34.5",
+    "sharp": "0.34.3",
     "ffmpeg-static": "^5.2.0",
     "link-preview-js": "^3.0.0"
   },
